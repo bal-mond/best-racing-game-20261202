@@ -1,0 +1,29 @@
+/* Page chrome around the Ember Coast Grand Prix canvas. */
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #1a1030;
+  color: #f5f5ee;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+#stage {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 12px;
+}
+
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  background: #2b1a4e;
+  box-shadow: 0 8px 40px rgba(0, 0, 0, 0.5);
+}
+
+#help {
+  margin: 10px 4px 0;
+  font-size: 14px;
+  color: rgba(245, 245, 238, 0.75);
+}
